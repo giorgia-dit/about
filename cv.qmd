@@ -57,7 +57,7 @@ Dissertation (language: IT) in Inference and Probability: "*Pilot statistical st
 
 | Programming | Tools |
 |---|---|
-| Back-end (**Python-Django**, **PostgreSQL**) and front-end (**HTML**, **CSS-Bootstrap**, **HTMX**, basics of React and JS) web development. | Version control with **Git** (**GitHub**, **Bitbucket**). |
+| Back-end (**Python-Django**, **PostgreSQL**) and front-end (**HTML**, **CSS-Bootstrap**, **HTMX**, basics of React and JS) web development. | Command line (bash/zsh) and version control with **Git** (**GitHub**, **Bitbucket**). |
 | Data pipelines and analytics apps on cloud data platforms (**Databricks**, **Deepnote**). | Communication and collaboration with **Microsoft Teams**, **Slack**, **Google Workspace**. |
 | Data analysis and statistical modeling with **Python**, **STATA**. | Project management with the **Atlassian** suite (**Jira**, **Confluence**, **Trello**). |
 | Data wrangling and visualization in **R**, **Python** (Tidyverse, Pandas, Seaborn). | Reporting with **Quarto**. |
