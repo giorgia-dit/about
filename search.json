@@ -34,7 +34,7 @@
     "href": "cv.html#computer-skills-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120736f6c696420666c6f7070792d6469736b203e7d7d",
     "title": "Curriculum Vitae",
     "section": "Computer skills  ",
-    "text": "Computer skills  \n\n\n\n\n\n\n\nProgramming\nTools\n\n\n\n\nBack-end (Python-Django, PostgreSQL) and front-end (HTML, CSS-Bootstrap, HTMX, basics of React and JS) web development.\nVersion control with Git (GitHub, Bitbucket).\n\n\nData pipelines and analytics apps on cloud data platforms (Databricks, Deepnote).\nCommunication and collaboration with Microsoft Teams, Slack, Google Workspace.\n\n\nData analysis and statistical modeling with Python, STATA.\nProject management with the Atlassian suite (Jira, Confluence, Trello).\n\n\nData wrangling and visualization in R, Python (Tidyverse, Pandas, Seaborn).\nReporting with Quarto.\n\n\nBasics of web native data visualizations with D3 and Observable.\nVisual and graphic design with Adobe Illustrator.",
+    "text": "Computer skills  \n\n\n\n\n\n\n\nProgramming\nTools\n\n\n\n\nBack-end (Python-Django, PostgreSQL) and front-end (HTML, CSS-Bootstrap, HTMX, basics of React and JS) web development.\nCommand line (bash/zsh) and version control with Git (GitHub, Bitbucket).\n\n\nData pipelines and analytics apps on cloud data platforms (Databricks, Deepnote).\nCommunication and collaboration with Microsoft Teams, Slack, Google Workspace.\n\n\nData analysis and statistical modeling with Python, STATA.\nProject management with the Atlassian suite (Jira, Confluence, Trello).\n\n\nData wrangling and visualization in R, Python (Tidyverse, Pandas, Seaborn).\nReporting with Quarto.\n\n\nBasics of web native data visualizations with D3 and Observable.\nVisual and graphic design with Adobe Illustrator.",
     "crumbs": [
       "CV"
     ]
@@ -91,17 +91,6 @@
     ]
   },
   {
-    "objectID": "side.html",
-    "href": "side.html",
-    "title": "Side projects and notes",
-    "section": "",
-    "text": "Paperplanes\nI am a co(n)founder of this small beauty-spreading project. \nPaperplanes is a social media channel sharing hidden, beautiful contents, each matched with an open question.\nIt helped me improve project management and team building skills, as well as the ability to fit creativity into deadlines.\n\n\n\njordi lou\nMusic is my way to blow off steam.\nI enjoy both listening and playing. I used to write only for myself, but eventually I started working on my first releases, published under the name jordi lou.",
-    "crumbs": [
-      "Projects",
-      "Others"
-    ]
-  },
-  {
     "objectID": "webapps.html",
     "href": "webapps.html",
     "title": "Web apps",
@@ -110,6 +99,17 @@
     "crumbs": [
       "Projects",
       "Web apps"
+    ]
+  },
+  {
+    "objectID": "side.html",
+    "href": "side.html",
+    "title": "Side projects and notes",
+    "section": "",
+    "text": "Paperplanes\nI am a co(n)founder of this small beauty-spreading project. \nPaperplanes is a social media channel sharing hidden, beautiful contents, each matched with an open question.\nIt helped me improve project management and team building skills, as well as the ability to fit creativity into deadlines.\n\n\n\njordi lou\nMusic is my way to blow off steam.\nI enjoy both listening and playing. I used to write only for myself, but eventually I started working on my first releases, published under the name jordi lou.",
+    "crumbs": [
+      "Projects",
+      "Others"
     ]
   }
 ]
