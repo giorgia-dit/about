@@ -4,24 +4,24 @@
     "href": "cv.html",
     "title": "Curriculum Vitae",
     "section": "",
-    "text": "Officinae Bio / Venice, Italy\nApril 2024 - Present\nDeveloper working on innovative biotech projects, in charge of both data science and web developing tasks.\n\n\n\n\nUniversity of Bologna - DIMEC / Bologna, Italy\nSeptember 2021 - March 2024\nStatistician for the EU-funded research project ORCHESTRA, designed to establish an international large-scale cohort to use as ground of research to improve the prevention and treatment of COVID-19.  \n[Area of competence: WP5, healthcare workers cohort.]",
+    "text": "Officinae Bio / Venice, Italy\nApril 2024 - Present\nFull-stack developer working on biotech projects, with a focus on web development and data.\n\nMain project: development of a large e-commerce platform with integrated tools for biological sequence design and optimization (Django, Bootstrap, HTMX).\nInternal data apps: Python applications on Databricks that collect and integrate data from internal and external sources, supporting internal business intelligence reporting.\n\n\n\n\nUniversity of Bologna - DIMEC / Bologna, Italy\nSeptember 2021 - March 2024\nStatistician for the EU-funded research project ORCHESTRA, designed to establish an international large-scale cohort to use as ground of research to improve the prevention and treatment of COVID-19.  \n[Area of competence: WP5, healthcare workers cohort.]",
     "crumbs": [
       "CV"
     ]
   },
   {
-    "objectID": "cv.html#work-experiences",
-    "href": "cv.html#work-experiences",
+    "objectID": "cv.html#work-experience-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120736f6c6964206275696c64696e67203e7d7d",
+    "href": "cv.html#work-experience-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120736f6c6964206275696c64696e67203e7d7d",
     "title": "Curriculum Vitae",
     "section": "",
-    "text": "Officinae Bio / Venice, Italy\nApril 2024 - Present\nDeveloper working on innovative biotech projects, in charge of both data science and web developing tasks.\n\n\n\n\nUniversity of Bologna - DIMEC / Bologna, Italy\nSeptember 2021 - March 2024\nStatistician for the EU-funded research project ORCHESTRA, designed to establish an international large-scale cohort to use as ground of research to improve the prevention and treatment of COVID-19.  \n[Area of competence: WP5, healthcare workers cohort.]",
+    "text": "Officinae Bio / Venice, Italy\nApril 2024 - Present\nFull-stack developer working on biotech projects, with a focus on web development and data.\n\nMain project: development of a large e-commerce platform with integrated tools for biological sequence design and optimization (Django, Bootstrap, HTMX).\nInternal data apps: Python applications on Databricks that collect and integrate data from internal and external sources, supporting internal business intelligence reporting.\n\n\n\n\nUniversity of Bologna - DIMEC / Bologna, Italy\nSeptember 2021 - March 2024\nStatistician for the EU-funded research project ORCHESTRA, designed to establish an international large-scale cohort to use as ground of research to improve the prevention and treatment of COVID-19.  \n[Area of competence: WP5, healthcare workers cohort.]",
     "crumbs": [
       "CV"
     ]
   },
   {
-    "objectID": "cv.html#education",
-    "href": "cv.html#education",
+    "objectID": "cv.html#education-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120736f6c6964207363686f6f6c203e7d7d",
+    "href": "cv.html#education-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120736f6c6964207363686f6f6c203e7d7d",
     "title": "Curriculum Vitae",
     "section": "Education  ",
     "text": "Education  \n\nMSc Statistical Sciences (curriculum: Data Science)\nUniversity of Bologna / Bologna, Italy\nSeptember 2018 - March 2021\nGraduated with 110 / 110 cum laude\nDissertation in Natural Language Processing: “Variational Sequence Labeling for Part-of-Speech tagging: a BERT-based approach” \nIncreased experience with deep learning models (VAEs, DNNs), language models (BERT) and Python coding.\n\n\nErasmus+ Study semester\nKøbenhavns Universitet / Copenhagen, Denmark\nJanuary 2020 - July 2020\nGained experience with ML and programming, improved (weekly) deadlines management.\n\n\nBSc Economics and Management\nUniversity of Trento / Trento, Italy\nSeptember 2015 - July 2018\nGraduated with 110 / 110 cum laude\nDissertation (language: IT) in Inference and Probability: “Pilot statistical study on the perception of the immigration phenomenon in the municipality of Trento”",
@@ -30,65 +30,43 @@
     ]
   },
   {
-    "objectID": "cv.html#computer-skills",
-    "href": "cv.html#computer-skills",
+    "objectID": "cv.html#computer-skills-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120736f6c696420666c6f7070792d6469736b203e7d7d",
+    "href": "cv.html#computer-skills-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120736f6c696420666c6f7070792d6469736b203e7d7d",
     "title": "Curriculum Vitae",
     "section": "Computer skills  ",
-    "text": "Computer skills  \n\n\n\n\n\n\n\nProgramming\nElse\n\n\n\n\nData analysis and statistical modeling with Python, STATA.\nGit / GitHub\n\n\nData wrangling and visualization in R, Python (Tidyverse, Pandas, Seaborn).\nReporting with Deepnote, Quarto.\n\n\nBack-end (Python-Django, PostgreSQL) and front-end (HTML, CSS-Bootstrap, basics of React and JS) web development.\nCollaborative work with Google Workspace, Slack, Trello.\n\n\nBasics of web native data visualizations with D3 and Observable.\nOS: MacOS, Windows, Linux (basics).",
+    "text": "Computer skills  \n\n\n\n\n\n\n\nProgramming\nTools\n\n\n\n\nBack-end (Python-Django, PostgreSQL) and front-end (HTML, CSS-Bootstrap, HTMX, basics of React and JS) web development.\nVersion control with Git (GitHub, Bitbucket).\n\n\nData pipelines and analytics apps on cloud data platforms (Databricks, Deepnote).\nCommunication and collaboration with Microsoft Teams, Slack, Google Workspace.\n\n\nData analysis and statistical modeling with Python, STATA.\nProject management with the Atlassian suite (Jira, Confluence, Trello).\n\n\nData wrangling and visualization in R, Python (Tidyverse, Pandas, Seaborn).\nReporting with Quarto.\n\n\nBasics of web native data visualizations with D3 and Observable.\nVisual and graphic design with Adobe Illustrator.",
     "crumbs": [
       "CV"
     ]
   },
   {
-    "objectID": "cv.html#languages",
-    "href": "cv.html#languages",
+    "objectID": "cv.html#languages-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120736f6c69642065617274682d6575726f7065203e7d7d",
+    "href": "cv.html#languages-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120736f6c69642065617274682d6575726f7065203e7d7d",
     "title": "Curriculum Vitae",
     "section": "Languages  ",
-    "text": "Languages  \nItalian (mother tongue) - English (C1, fluent)",
+    "text": "Languages  \nItalian (mother tongue)\nEnglish (C1, fluent)",
     "crumbs": [
       "CV"
     ]
   },
   {
-    "objectID": "cv.html#courses-and-certifications",
-    "href": "cv.html#courses-and-certifications",
+    "objectID": "cv.html#courses-and-certifications-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120736f6c6964207370696e6e6572203e7d7d",
+    "href": "cv.html#courses-and-certifications-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120736f6c6964207370696e6e6572203e7d7d",
     "title": "Curriculum Vitae",
     "section": "Courses and certifications  ",
-    "text": "Courses and certifications  \nData Visualization and Information Design: Create a Visual Model (a course by Federica Fragapane) [Domestika, September 2024]\nNeo4j Certified Professional [Neo4j, September 2024]\nIntroduction to data engineering [IBM (Coursera), January 2024]\nFoundations of User Experience (UX) Design [Google, September 2023]",
+    "text": "Courses and certifications  \nDatabricks Fundamentals [Databricks Academy, Spring 2026]\nData Visualization and Information Design: Create a Visual Model (a course by Federica Fragapane) [Domestika, September 2024]\nNeo4j Certified Professional [Neo4j, September 2024]\nIntroduction to data engineering [IBM (Coursera), January 2024]\nFoundations of User Experience (UX) Design [Google, September 2023]",
     "crumbs": [
       "CV"
     ]
   },
   {
-    "objectID": "cv.html#publications",
-    "href": "cv.html#publications",
+    "objectID": "cv.html#publications-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120736f6c6964206e6577737061706572203e7d7d",
+    "href": "cv.html#publications-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120736f6c6964206e6577737061706572203e7d7d",
     "title": "Curriculum Vitae",
-    "section": "Publications  ",
-    "text": "Publications  \nSpiteri, Gianluca et al. (2024). Protective role of SARS-CoV-2 anti-S IgG against breakthrough infections among European healthcare workers during pre and post-Omicron surge-ORCHESTRA project. Infection, 52, 4.\nLeomanni, Ludovica et al. (2023). Determinants of Anti-S Immune Response at 12 Months after SARS-CoV-2 Vaccination in a Multicentric European Cohort of Healthcare Workers-ORCHESTRA Project. Vaccines, 11, 10, 1527.\nViolán, Concepción et al. (2023). Multimorbidity and Serological Response to SARS-CoV-2 Nine Months after 1st Vaccine Dose: European Cohort of Healthcare Workers-Orchestra Project. Vaccines, 11, 8, 1340.\nMansour, Ihab et al. (2023). Factors Associated with SARS-CoV-2 Infection before Vaccination among European Health Care Workers. La Medicina del lavoro, 114, 3.\nSansone, Emanuele et al. (2023). The Effect of the Immunization Schedule and Antibody Levels (Anti-S) on the Risk of SARS-CoV-2 Infection in a Large Cohort of Healthcare Workers in Northern Italy. Vaccines, 11, 4, 746.\nCollatuzzo, Giulia et al. (2023). Temporal trends of COVID-19 antibodies in vaccinated healthcare workers undergoing repeated serological sampling: An individual-level analysis within 13 months in the ORCHESTRA cohort. Frontiers in immunology, 13, 1079884.\nCollatuzzo, Giulia et al. (2022). Determinants of Anti-S Immune Response at 9 Months after COVID-19 Vaccination in a Multicentric European Cohort of Healthcare Workers-ORCHESTRA Project. Viruses, 14, 12 2657.\nCollatuzzo, Giulia et al. (2022). Effectiveness of prevention of SARS-CoV-2 transmission among unvaccinated Italian healthcare workers. La Medicina Del Lavoro, 113, 6.\nCollatuzzo, Giulia et al. (2022). Determinants of anti-S immune response at 6 months after COVID-19 vaccination in a multicentric European cohort of healthcare workers - ORCHESTRA project. Frontiers in immunology, 13, 986085.\nPorru, Stefano et al. (2022). SARS-CoV-2 Breakthrough Infections: Incidence and Risk Factors in a Large European Multicentric Cohort of Health Workers. Vaccines, 10(8), 1193.",
+    "section": "Publications ",
+    "text": "Publications \nSpiteri, Gianluca et al. (2024). Protective role of SARS-CoV-2 anti-S IgG against breakthrough infections among European healthcare workers during pre and post-Omicron surge-ORCHESTRA project. Infection, 52, 4.\nLeomanni, Ludovica et al. (2023). Determinants of Anti-S Immune Response at 12 Months after SARS-CoV-2 Vaccination in a Multicentric European Cohort of Healthcare Workers-ORCHESTRA Project. Vaccines, 11, 10, 1527.\nViolán, Concepción et al. (2023). Multimorbidity and Serological Response to SARS-CoV-2 Nine Months after 1st Vaccine Dose: European Cohort of Healthcare Workers-Orchestra Project. Vaccines, 11, 8, 1340.\n\n\nShow older publications\n\nMansour, Ihab et al. (2023). Factors Associated with SARS-CoV-2 Infection before Vaccination among European Health Care Workers. La Medicina del lavoro, 114, 3.\nSansone, Emanuele et al. (2023). The Effect of the Immunization Schedule and Antibody Levels (Anti-S) on the Risk of SARS-CoV-2 Infection in a Large Cohort of Healthcare Workers in Northern Italy. Vaccines, 11, 4, 746.\nCollatuzzo, Giulia et al. (2023). Temporal trends of COVID-19 antibodies in vaccinated healthcare workers undergoing repeated serological sampling: An individual-level analysis within 13 months in the ORCHESTRA cohort. Frontiers in immunology, 13, 1079884.\nCollatuzzo, Giulia et al. (2022). Determinants of Anti-S Immune Response at 9 Months after COVID-19 Vaccination in a Multicentric European Cohort of Healthcare Workers-ORCHESTRA Project. Viruses, 14, 12, 2657.\nCollatuzzo, Giulia et al. (2022). Effectiveness of prevention of SARS-CoV-2 transmission among unvaccinated Italian healthcare workers. La Medicina Del Lavoro, 113, 6.\nCollatuzzo, Giulia et al. (2022). Determinants of anti-S immune response at 6 months after COVID-19 vaccination in a multicentric European cohort of healthcare workers - ORCHESTRA project. Frontiers in immunology, 13, 986085.\nPorru, Stefano et al. (2022). SARS-CoV-2 Breakthrough Infections: Incidence and Risk Factors in a Large European Multicentric Cohort of Health Workers. Vaccines, 10(8), 1193.",
     "crumbs": [
       "CV"
-    ]
-  },
-  {
-    "objectID": "side.html",
-    "href": "side.html",
-    "title": "Projects and sidenotes",
-    "section": "",
-    "text": "Wonka: the sweetiest Christmas game  \nDecember 2024\nFor Christmas, I created a surprise game for my friends, inspired by the classic golden ticket from Charlie and the Chocolate Factory. I mailed each of them a chocolate bar — but only one lucky bar had a golden ticket hidden inside.\nTo add some interactivity, I built a little website where they could track their chocolate deliveries, mark when they’d received them, and ultimately find out who found the golden ticket.\n\nTools: Python (Django), HTML, CSS (Bootstrap), Adobe Illustrator.\nSource code  \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nVideo\n\n\n\n\n\n \n\n\nPaperplanes  \nI am a co(n)founder of this small beauty-spreading project. \nPaperplanes is a social media channel sharing hidden, beautiful contents, each matched with an open question.\nIt helped me improve project management and team building skills, as well as the ability to fit creativity into deadlines.\n\n \n\n\njordi lou  \nMusic is my way to blow off steam.\nI enjoy both listening and playing. I used to write only for myself, but eventually I started working on my first releases, published under the name jordi lou.",
-    "crumbs": [
-      "Projects",
-      "Others"
-    ]
-  },
-  {
-    "objectID": "visuals.html",
-    "href": "visuals.html",
-    "title": "Data-viz projects",
-    "section": "",
-    "text": "How many of us are living alone?\nSeptember 2024\nOutline: a visual investigation about the rising of single-person households in 24 countries, over the period 2003-2018. Tools: Python (data wrangling only), Adobe Illustrator.\nSource code + complete PDF  \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n \n\n\nA one-year long talk\nDecember 2022\nOutline: sometimes, it is fun to look back when the end comes. A one-year-long talk is a short ride in the longest WhatsApp talk I had over the 2022. \nTools: Python (cleaning, wrangling), R (visualization). \nSource code  \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n \n\n\nFIFA World Cups\nJuly 2022\nOutline: first D3 project. An exploration of participants and storylines of FIFA World Cups over the history. \nTools: Observable, D3. \nSource code  \n\n\n \n\n\n#tidytuesday\nMarch-April 2022\nOutline: some submissions to Tidy Tuesday - project providing a safe and supportive forum for individuals to practice their wrangling and data visualization skills in th R ecosystem. \nTools: R. \nSource code",
-    "crumbs": [
-      "Projects",
-      "Visualizations"
     ]
   },
   {
@@ -96,9 +74,42 @@
     "href": "index.html",
     "title": "Giorgia Ditano",
     "section": "",
-    "text": "Hello, this is Giorgia.\nI am a developer and data scientist based in Bologna (Italy).\nI am a methodic and thoughtful person: precision and committment are my assets.  \nI firmly believe in the power of data to draw a reliable map for any creation process.",
+    "text": "Hello, this is Giorgia.\nI am a software developer and data analyst.\nI am a methodic and thoughtful person: precision and committment are my assets.  \nI believe in the power of data to draw a reliable map for any creation process.",
     "crumbs": [
       "About"
+    ]
+  },
+  {
+    "objectID": "visuals.html",
+    "href": "visuals.html",
+    "title": "Visualizations",
+    "section": "",
+    "text": "How many of us are living alone?\nSeptember 2024\nOutline: a visual investigation about the rising of single-person households in 24 countries, over the period 2003-2018. Tools: Python (data wrangling only), Adobe Illustrator.\nSource code + complete PDF  \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nA one-year long talk\nDecember 2022\nOutline: sometimes, it is fun to look back when the end comes. A one-year-long talk is a short ride in the longest WhatsApp talk I had over the 2022. \nTools: Python (cleaning, wrangling), R (visualization). \nSource code  \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n#tidytuesday\nMarch-April 2022\nOutline: some submissions to Tidy Tuesday - project providing a safe and supportive forum for individuals to practice their wrangling and data visualization skills in th R ecosystem. \nTools: R. \nSource code",
+    "crumbs": [
+      "Projects",
+      "Visualizations"
+    ]
+  },
+  {
+    "objectID": "side.html",
+    "href": "side.html",
+    "title": "Side projects and notes",
+    "section": "",
+    "text": "Paperplanes\nI am a co(n)founder of this small beauty-spreading project. \nPaperplanes is a social media channel sharing hidden, beautiful contents, each matched with an open question.\nIt helped me improve project management and team building skills, as well as the ability to fit creativity into deadlines.\n\n\n\njordi lou\nMusic is my way to blow off steam.\nI enjoy both listening and playing. I used to write only for myself, but eventually I started working on my first releases, published under the name jordi lou.",
+    "crumbs": [
+      "Projects",
+      "Others"
+    ]
+  },
+  {
+    "objectID": "webapps.html",
+    "href": "webapps.html",
+    "title": "Web apps",
+    "section": "",
+    "text": "Every Christmas, I build a small game for my friends: a mix of physical objects sent by mail and a web app that ties everything together. It’s my favorite way to stay close to people who live far away - and a yearly excuse to experiment with new ideas.\n\nTak for sidst: a long winter table\nDecember 2026 — in progress\nA game built around a Danish expression: tak for sidst, “thanks for the last time”. It’s what you say when you meet someone again — a delayed thank you, never forgotten, for the time already spent together. This Christmas, I wanted to celebrate the time in between: the one we spend missing each other, and trying to stay close.\nI mailed each friend a collectible card with an NFC chip hid inside: a pass to a Christmas Eve dinner, showing four personal qualities scored by hand. Tapping the card on a phone opens a website showing a long winter table, set for thirty. As each guest sits down, a small lamp lights up next to their name.\nFour colored threads run along the table, one per quality. Every day a guest comes back, the scores on their card make the threads grow. The shared mission: bring the threads to the far end of the table before the night of December 24th — only then will dinner be served, along with a small surprise.\nTools: Python (Django), HTML, CSS (Bootstrap, SCSS), HTMX, JavaScript (canvas), Adobe Illustrator.\nSource code  \n\n\nTwinkle Town: lighting up an invisible village\nDecember 2025\nA game inspired by Italo Calvino’s Invisible Cities. I mailed each friend an envelope with a postcard (with a QR code to the website) and two small clue packets: a LEGO brick and a word in Morse code.\nI built a website showing a stylized map of a small town, with streets named after colors and numbered houses. The LEGO brick was a physical address: its color and number of studs led each friend to their own house. Clicking on it revealed a short, magical description of the house — a portrait of its owner — and asked for a password, hidden in the Morse clue.\nEach correct password turned on the light in a house. The shared goal was to light up the whole village, unlocking a final message and a small collective gift.\nTools: Python (Django), HTML, CSS (Bootstrap), Adobe Illustrator.\nSource code  \n\n\nWonka: the sweetest Christmas game\nDecember 2024\nA game inspired by the golden ticket from Charlie and the Chocolate Factory. I mailed each friend a chocolate bar — but only one lucky bar hid a golden ticket inside.\nI built a website where everyone could track their chocolate deliveries, mark them as received, and eventually find out who found the golden ticket.\n\nTools: Python (Django), HTML, CSS (Bootstrap), Adobe Illustrator.\nSource code",
+    "crumbs": [
+      "Projects",
+      "Web apps"
     ]
   }
 ]
