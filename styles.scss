@@ -1,0 +1,26 @@
+/*-- scss:defaults --*/
+
+// Warm neutral palette
+$body-bg: #faf8f5;
+$body-color: #2b2825;
+$link-color: #7a6555;
+$text-muted: #8a827a;
+
+/*-- scss:rules --*/
+
+#quarto-sidebar-glass {
+  display: none;
+}
+
+.quarto-title .subtitle {
+  font-size: 1rem;
+  color: $text-muted;
+}
+
+h2, #quarto-content section:first-of-type h2:first-of-type {
+  margin-top: 3rem;
+}
+
+h3 {
+  margin-top: 3rem;
+}

@@ -1,5 +1,6 @@
 ---
-title: "Data-viz projects"
+title: "Visualizations"
+subtitle: "Data-viz projects and explorations"
 toc: true
 ---
 
@@ -19,7 +20,6 @@ toc: true
 
 :::
 
-&nbsp;
 
 ### A one-year long talk
 *December 2022*
@@ -37,19 +37,6 @@ toc: true
 
 :::
 
-&nbsp;
-
-### FIFA World Cups
-*July 2022*
-
-`Outline`: first D3 project. An exploration of participants and storylines of FIFA World Cups over the history.\    
-`Tools`: Observable, D3.\   
-`Source code`&nbsp; [{{< fa solid arrow-up-right-from-square >}}](https://observablehq.com/@giorgia-dit/fifa-world-cups-1930-2018)
-
-<iframe width="100%" height="500" frameborder="0"
-  src="https://observablehq.com/embed/@giorgia-dit/fifa-world-cups-1930-2018@2018?cell=*"></iframe>
-
-&nbsp;
 
 ### \#tidytuesday
 *March-April 2022*   

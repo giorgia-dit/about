@@ -407,3 +407,5 @@ FodyWeavers.xsd
 # venv
 /env/
 /.luarc.json
+
+**/*.quarto_ipynb

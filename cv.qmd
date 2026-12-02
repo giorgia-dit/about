@@ -1,17 +1,20 @@
 ---
 title: "Curriculum Vitae"
-subtitle: "Last updated: September, 2024"
+subtitle: "Last updated: December, 2026"
 toc: true
 ---
 
-## Work experiences  {{< fa solid building >}}
+## Work experience  {{< fa solid building >}}
 
-#### Senior associate scientist and developer
+#### Senior associate software developer
 
 [*Officinae Bio*](https://officinae.bio/) / *Venice, Italy*\
 **April 2024 - Present**
 
-Developer working on innovative biotech projects, in charge of both data science and web developing tasks. \
+Full-stack developer working on biotech projects, with a focus on web development and data.
+
+- **Main project**: development of a large e-commerce platform with integrated tools for biological sequence design and optimization (**Django**, **Bootstrap**, **HTMX**).
+- **Internal data apps**: Python applications on **Databricks** that collect and integrate data from internal and external sources, supporting internal business intelligence reporting.
 
 
 #### Research fellow (Statistician)
@@ -22,7 +25,6 @@ Developer working on innovative biotech projects, in charge of both data science
 Statistician for the EU-funded research project [ORCHESTRA](https://orchestra-cohort.eu/), designed to establish an international large-scale cohort to use as ground of research to improve the prevention and treatment of COVID-19.  \
 \[Area of competence: WP5, healthcare workers cohort.\]
 
-&nbsp;
 
 ## Education  {{< fa solid school >}}
 
@@ -50,26 +52,28 @@ Gained experience with ML and programming, improved (weekly) deadlines managemen
 Graduated with 110 / 110 cum laude\
 Dissertation (language: IT) in Inference and Probability: "*Pilot statistical study on the perception of the immigration phenomenon in the municipality of Trento*"
 
-&nbsp;
 
 ## Computer skills  {{< fa solid floppy-disk >}}
 
-| Programming | Else |
+| Programming | Tools |
 |---|---|
-| Data analysis and statistical modeling with **Python**, **STATA**. | **Git**  /  **GitHub** |
-| Data wrangling and visualization in **R**, **Python** (Tidyverse, Pandas, Seaborn). | Reporting with **Deepnote**, **Quarto**. |
-| Back-end (**Python-Django**, **PostgreSQL**) and front-end (**HTML**, **CSS-Bootstrap**, basics of React and JS) web development. | Collaborative work with **Google Workspace**, **Slack**, **Trello**. |
-| Basics of web native data visualizations with **D3** and **Observable**. | **OS**: MacOS, Windows, Linux (basics). |
+| Back-end (**Python-Django**, **PostgreSQL**) and front-end (**HTML**, **CSS-Bootstrap**, **HTMX**, basics of React and JS) web development. | Version control with **Git** (**GitHub**, **Bitbucket**). |
+| Data pipelines and analytics apps on cloud data platforms (**Databricks**, **Deepnote**). | Communication and collaboration with **Microsoft Teams**, **Slack**, **Google Workspace**. |
+| Data analysis and statistical modeling with **Python**, **STATA**. | Project management with the **Atlassian** suite (**Jira**, **Confluence**, **Trello**). |
+| Data wrangling and visualization in **R**, **Python** (Tidyverse, Pandas, Seaborn). | Reporting with **Quarto**. |
+| Basics of web native data visualizations with **D3** and **Observable**. | Visual and graphic design with **Adobe Illustrator**. |
 
-&nbsp;
 
 ## Languages  {{< fa solid earth-europe >}}
 
-Italian (mother tongue) - English (C1, fluent)
+**Italian** (mother tongue)
 
-&nbsp;
+**English** (C1, fluent)
+
 
 ## Courses and certifications  {{< fa solid spinner >}}
+
+**Databricks Fundamentals** [*Databricks Academy*, Spring 2026]
 
 **Data Visualization and Information Design: Create a Visual Model (a course by Federica Fragapane)** [*Domestika*, September 2024]
 
@@ -79,9 +83,8 @@ Italian (mother tongue) - English (C1, fluent)
 
 **Foundations of User Experience (UX) Design** [*Google*, September 2023]
 
-&nbsp;
 
-## Publications  {{< fa solid newspaper >}}
+## Publications  {{< fa solid newspaper >}}
 
 Spiteri, Gianluca et al. (2024). [Protective role of SARS-CoV-2 anti-S IgG against breakthrough infections among European healthcare workers during pre and post-Omicron surge-ORCHESTRA project.](https://pubmed.ncbi.nlm.nih.gov/38326526/) *Infection*, 52, 4.
 
@@ -89,16 +92,21 @@ Leomanni, Ludovica et al. (2023). [Determinants of Anti-S Immune Response at 12 
 
 Violán, Concepción et al. (2023). [Multimorbidity and Serological Response to SARS-CoV-2 Nine Months after 1st Vaccine Dose: European Cohort of Healthcare Workers-Orchestra Project.](https://pubmed.ncbi.nlm.nih.gov/37631908/) *Vaccines*, 11, 8, 1340.
 
+<details>
+<summary>Show older publications</summary>
+
 Mansour, Ihab et al. (2023). [Factors Associated with SARS-CoV-2 Infection before Vaccination among European Health Care Workers.](https://pubmed.ncbi.nlm.nih.gov/37309880/) *La Medicina del lavoro*, 114, 3.
 
 Sansone, Emanuele et al. (2023). [The Effect of the Immunization Schedule and Antibody Levels (Anti-S) on the Risk of SARS-CoV-2 Infection in a Large Cohort of Healthcare Workers in Northern Italy.](https://pubmed.ncbi.nlm.nih.gov/37122701/) *Vaccines*, 11, 4, 746.
 
 Collatuzzo, Giulia et al. (2023). [Temporal trends of COVID-19 antibodies in vaccinated healthcare workers undergoing repeated serological sampling: An individual-level analysis within 13 months in the ORCHESTRA cohort.](https://pubmed.ncbi.nlm.nih.gov/36713452/) *Frontiers in immunology*, 13, 1079884.
 
-Collatuzzo, Giulia et al. (2022). [Determinants of Anti-S Immune Response at 9 Months after COVID-19 Vaccination in a Multicentric European Cohort of Healthcare Workers-ORCHESTRA Project.](https://pubmed.ncbi.nlm.nih.gov/36560660/) *Viruses*, 14, 12 2657.
+Collatuzzo, Giulia et al. (2022). [Determinants of Anti-S Immune Response at 9 Months after COVID-19 Vaccination in a Multicentric European Cohort of Healthcare Workers-ORCHESTRA Project.](https://pubmed.ncbi.nlm.nih.gov/36560660/) *Viruses*, 14, 12, 2657.
 
 Collatuzzo, Giulia et al. (2022). [Effectiveness of prevention of SARS-CoV-2 transmission among unvaccinated Italian healthcare workers.](https://pubmed.ncbi.nlm.nih.gov/36475504/) *La Medicina Del Lavoro*, 113, 6.
 
 Collatuzzo, Giulia et al. (2022). [Determinants of anti-S immune response at 6 months after COVID-19 vaccination in a multicentric European cohort of healthcare workers - ORCHESTRA project.](https://pubmed.ncbi.nlm.nih.gov/36248889/) *Frontiers in immunology*, 13, 986085.
 
 Porru, Stefano et al. (2022). [SARS-CoV-2 Breakthrough Infections: Incidence and Risk Factors in a Large European Multicentric Cohort of Health Workers.](https://pubmed.ncbi.nlm.nih.gov/36016081/) *Vaccines*, 10(8), 1193.
+
+</details>

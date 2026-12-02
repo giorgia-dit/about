@@ -3,7 +3,7 @@ title: "Giorgia Ditano"
 page-layout: full
 about:
   template: jolla
-  image: "train.jpg" 
+  image: "headshot.jpg" 
   image-width: 12em
   links:
     - icon: linkedin
@@ -16,7 +16,7 @@ about:
 
 Hello, this is Giorgia.
 
-I am a developer and data scientist based in Bologna (Italy). 
+I am a software developer and data analyst. 
 
 I am a methodic and thoughtful person: precision and committment are my assets. \   
-I firmly believe in the power of data to draw a reliable map for any creation process.
+I believe in the power of data to draw a reliable map for any creation process.

@@ -1,0 +1,11 @@
+typography:
+  fonts:
+    - family: Inter
+      source: google
+      weight: [200, 300, 400, 500, 600]
+  base:
+    family: Inter
+    weight: 300
+  headings:
+    family: Inter
+    weight: 500

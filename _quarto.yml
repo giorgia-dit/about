@@ -3,27 +3,26 @@ project:
 
 website:
   sidebar:
-    style: "docked"
+    style: 'docked'
     search: true
     contents:
-      - text: "About"
+      - text: 'About'
         file: index.qmd
-      - text: "CV"
+      - text: 'CV'
         file: cv.qmd
-      - section: "Projects"
+      - section: 'Projects'
         contents:
-        - text: "Visualizations"
-          file: visuals.qmd
-        - text: "Others"
-          file: side.qmd
+          - text: 'Web apps'
+            file: webapps.qmd
+          - text: 'Visualizations'
+            file: visuals.qmd
+          - text: 'Others'
+            file: side.qmd
 
 format:
   html:
-    css: styles.css
+    theme: [default, brand, styles.scss]
     toc: true
 
 execute:
   freeze: auto
-
-
-
