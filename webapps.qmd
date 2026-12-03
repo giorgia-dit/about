@@ -1,6 +1,6 @@
 ---
-title: "Web apps"
-subtitle: "Small web projects, built with Django"
+title: "Tangible interaction"
+subtitle: "Small games mixing physical objects and Django apps"
 toc: true
 ---
 

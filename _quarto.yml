@@ -12,9 +12,9 @@ website:
         file: cv.qmd
       - section: 'Projects'
         contents:
-          - text: 'Web apps'
+          - text: 'Tangible interaction'
             file: webapps.qmd
-          - text: 'Visualizations'
+          - text: 'Data visualization'
             file: visuals.qmd
           - text: 'Others'
             file: side.qmd
