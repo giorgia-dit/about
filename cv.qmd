@@ -73,7 +73,9 @@ Dissertation (language: IT) in Inference and Probability: "*Pilot statistical st
 
 ## Courses and certifications  {{< fa solid spinner >}}
 
-**Databricks Fundamentals** [*Databricks Academy*, Spring 2026]
+**Databricks Fundamentals** [*Databricks Academy*, March 2026]
+
+**Interno Verde Dataviz Workshop** [*StudioNilo*, October 2024]
 
 **Data Visualization and Information Design: Create a Visual Model (a course by Federica Fragapane)** [*Domestika*, September 2024]
 
